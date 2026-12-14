@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hero-station.svg" width="100%" alt="Blunt Swordman, software engineer in Jakarta. A night train platform with a station sign naming the neighbouring stops: backend and distributed systems." />
+  <a href="https://mein-gehirn.tech"><img src="assets/hero-station.svg" width="100%" alt="Blunt Swordman, software engineer in Jakarta. A night train platform with a station sign naming the neighbouring stops: backend and distributed systems." /></a>
 
   <a href="https://mein-gehirn.tech"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-202A3B?style=flat-square&amp;logo=firefoxbrowser&amp;logoColor=EAD5C7&amp;labelColor=202A3B" /></a>
   <a href="https://www.linkedin.com/in/bedy-briliant-wijaya/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-202A3B?style=flat-square&amp;logo=linkedin&amp;logoColor=EAD5C7&amp;labelColor=202A3B" /></a>
@@ -9,15 +9,9 @@
 
 ## Beneath the surface
 
-<img align="right" src="assets/cameo-duotone.jpg" width="160" alt="Anime character portrait, tinted in the profile's ink and amber palette" />
-
 I build reliable backend services, microservices and distributed systems, and I like knowing how things work one layer further down than I need to.
 
-I write <img src="https://img.shields.io/badge/TypeScript-202A3B?style=flat-square&amp;logo=typescript&amp;logoColor=D8AA85" alt="TypeScript" align="center" /> <img src="https://img.shields.io/badge/Go-202A3B?style=flat-square&amp;logo=go&amp;logoColor=D8AA85" alt="Go" align="center" /> <img src="https://img.shields.io/badge/Java-202A3B?style=flat-square&amp;logo=openjdk&amp;logoColor=D8AA85" alt="Java" align="center" /> in <img src="https://img.shields.io/badge/Zed-202A3B?style=flat-square&amp;logo=zedindustries&amp;logoColor=D8AA85" alt="Zed editor" align="center" />.
-
-<br clear="both" />
-
-<img src="assets/route-map.svg" width="100%" alt="Route map of a request: client, gateway, services, queue, store. The stretch from gateway to store is the part I work on." />
+<img src="assets/commuter-pass.svg" width="100%" alt="Commuter pass with an anime-style portrait. Route: backend to distributed systems, via microservices. Writes TypeScript, Go and Java. Edits in Zed." />
 
 ## Timetable
 

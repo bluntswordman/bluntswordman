@@ -1,44 +1,75 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="t d">
   <title id="t">Blunt Swordman, software engineer in Jakarta</title>
-  <desc id="d">A night train platform drawn as a Japanese station sign. The sign reads Blunt Swordman, with the neighbouring stops backend and distributed systems.</desc>
+  <desc id="d">An animated night train platform. A lamp flickers on above a Japanese station sign that reads Blunt Swordman, with the neighbouring stops backend and distributed systems. A departure board cycles through the next stops while a train passes on the elevated line.</desc>
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#151E2D"/><stop offset=".85" stop-color="#4A4554"/></linearGradient>
-    <radialGradient id="lamp" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#D8AA85" stop-opacity=".45"/><stop offset="1" stop-color="#D8AA85" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#D8AA85" stop-opacity=".5"/><stop offset="1" stop-color="#D8AA85" stop-opacity="0"/></radialGradient>
     <clipPath id="c"><rect width="960" height="300" rx="12"/></clipPath>
     <style>
-      .train{animation:pass 14s cubic-bezier(.45,0,.2,1) 1.2s 1 both}
-      @keyframes pass{from{transform:translateX(-760px)}to{transform:translateX(0)}}
-      @media (prefers-reduced-motion:reduce){.train{animation:none}}
+      .lamp{animation:lamp 1.8s linear .4s both}
+      @keyframes lamp{0%{opacity:0}12%{opacity:.8}16%{opacity:.1}28%{opacity:.9}33%{opacity:.25}50%,100%{opacity:1}}
+      .dim{opacity:0;animation:dim 1.8s linear .4s both}
+      @keyframes dim{0%{opacity:.55}12%{opacity:.15}16%{opacity:.5}28%{opacity:.1}33%{opacity:.4}50%,100%{opacity:0}}
+      .train{animation:pass 18s linear 2.6s infinite both}
+      @keyframes pass{0%{transform:translateX(0)}36%,100%{transform:translateX(1260px)}}
+      .msg{opacity:0;animation:msg 12s linear 2.2s infinite both}
+      .m2{animation-delay:6.2s}.m3{animation-delay:10.2s}
+      @keyframes msg{0%{opacity:0}2%,31%{opacity:1}33%,100%{opacity:0}}
+      .led{animation:led 1.2s steps(1) 2.2s infinite both}
+      @keyframes led{0%{opacity:1}50%{opacity:.2}}
+      .star{animation:tw 3.6s ease-in-out infinite alternate}
+      @keyframes tw{from{opacity:.15}to{opacity:.9}}
+      .win{animation:win 6s steps(1) infinite}
+      @keyframes win{0%,64%{opacity:.75}65%,100%{opacity:.12}}
+      @media (prefers-reduced-motion:reduce){
+        .lamp,.dim,.train,.msg,.led,.star,.win{animation:none}
+        .m1{opacity:1}.train{transform:translateX(1005px)}
+      }
     </style>
   </defs>
   <g clip-path="url(#c)">
     <rect width="960" height="300" fill="url(#sky)"/>
+    <circle class="star" cx="290" cy="24" r="1.6" fill="#EAD5C7" style="animation-delay:0s"/>
+    <circle class="star" cx="430" cy="14" r="1.6" fill="#EAD5C7" style="animation-delay:1.3s"/>
+    <circle class="star" cx="600" cy="22" r="1.6" fill="#EAD5C7" style="animation-delay:2.1s"/>
+    <circle class="star" cx="735" cy="30" r="1.6" fill="#EAD5C7" style="animation-delay:0.6s"/>
+    <circle class="star" cx="780" cy="62" r="1.6" fill="#EAD5C7" style="animation-delay:1.8s"/>
+    <circle class="star" cx="905" cy="34" r="1.6" fill="#EAD5C7" style="animation-delay:2.7s"/>
+    <circle class="star" cx="170" cy="150" r="1.6" fill="#EAD5C7" style="animation-delay:3.2s"/>
     <circle cx="820" cy="150" r="58" fill="#D8AA85" opacity=".9"/>
     <path d="M0 196V182H34V167H62V179H88V160H112V173H136V185H175V170H206V183H227V156H247V169H277V186H322V174H354V184H387V162H413V175H447V185H479V165H503V177H521V156H545V177H581V167H613V185H640V172H670V185H705V167H726V182H761V158H786V175H812V185H842V169H872V181H900V160H921V174H960V300H0Z" fill="#202A3B"/>
-    <path d="M96 167h4m134-3h5m155 7h6m124-7h5m118 14h6m123-12h6m135 1h5" stroke="#D8AA85" stroke-width="2" stroke-linecap="round" opacity=".6"/>
-    <!-- elevated rail with one train, the only motion -->
+    <path class="win" d="M96 167h5" stroke="#D8AA85" stroke-width="2" stroke-linecap="round" style="animation-delay:0s;animation-duration:5s"/>
+    <path class="win" d="M234 164h5" stroke="#D8AA85" stroke-width="2" stroke-linecap="round" style="animation-delay:1.1s;animation-duration:7s"/>
+    <path class="win" d="M389 171h5" stroke="#D8AA85" stroke-width="2" stroke-linecap="round" style="animation-delay:2.3s;animation-duration:6s"/>
+    <path class="win" d="M519 164h5" stroke="#D8AA85" stroke-width="2" stroke-linecap="round" style="animation-delay:0.4s;animation-duration:8s"/>
+    <path class="win" d="M643 178h5" stroke="#D8AA85" stroke-width="2" stroke-linecap="round" style="animation-delay:3.1s;animation-duration:5.5s"/>
+    <path class="win" d="M772 166h5" stroke="#D8AA85" stroke-width="2" stroke-linecap="round" style="animation-delay:1.7s;animation-duration:7.5s"/>
+    <path class="win" d="M901 169h5" stroke="#D8AA85" stroke-width="2" stroke-linecap="round" style="animation-delay:0.9s;animation-duration:6.5s"/>
     <path d="M0 214H960V220H0Z" fill="#151E2D"/>
-    <g class="train"><path d="M640 196h170l14 9v9H632v-10z" fill="#4A4554"/><path d="M648 200h20v6h-20zM676 200h20v6h-20zM704 200h20v6h-20zM732 200h20v6h-20zM760 200h20v6h-20zM788 200h20v6h-20z" fill="#EAD5C7" opacity=".8"/></g>
-    <!-- platform -->
+    <g class="train"><path d="M-260 196h76v18h-76z" fill="#4A4554"/><path d="M-180 196h76v18h-76z" fill="#4A4554"/><path d="M-100 196h76v18h-76z" fill="#4A4554"/><path d="M-24 196h14l12 9v9h-26z" fill="#4A4554"/><path d="M-252 200h16v6h-16z" fill="#EAD5C7" opacity=".85"/><path d="M-228 200h16v6h-16z" fill="#EAD5C7" opacity=".85"/><path d="M-204 200h16v6h-16z" fill="#EAD5C7" opacity=".85"/><path d="M-172 200h16v6h-16z" fill="#EAD5C7" opacity=".85"/><path d="M-148 200h16v6h-16z" fill="#EAD5C7" opacity=".85"/><path d="M-124 200h16v6h-16z" fill="#EAD5C7" opacity=".85"/><path d="M-92 200h16v6h-16z" fill="#EAD5C7" opacity=".85"/><path d="M-68 200h16v6h-16z" fill="#EAD5C7" opacity=".85"/><path d="M-44 200h16v6h-16z" fill="#EAD5C7" opacity=".85"/><circle cx="-8" cy="208" r="2.2" fill="#D8AA85"/></g>
     <rect y="276" width="960" height="24" fill="#151E2D"/>
     <path d="M0 276H960" stroke="#D8AA85" stroke-width="5" stroke-dasharray="14 6"/>
-    <!-- lamp + sign -->
-    <path d="M300 40h360" stroke="#151E2D" stroke-width="4"/>
-    <path d="M330 44h300l60 210H270z" fill="url(#lamp)"/>
-    <path d="M312 230V276M648 230V276" stroke="#151E2D" stroke-width="8"/>
-    <rect x="232" y="78" width="496" height="160" rx="5" fill="#EAD5C7"/>
-    <g font-family="'Noto Sans JP','IPAPGothic',system-ui,sans-serif" text-anchor="middle">
-      <text x="480" y="110" font-size="15" letter-spacing="6" fill="#4A4554">ブラント・ソードマン</text>
-      <text x="480" y="156" font-size="42" font-weight="700" fill="#151E2D" letter-spacing="-.5">Blunt Swordman</text>
-    </g>
-    <rect x="232" y="174" width="496" height="30" fill="#202A3B"/>
-    <rect x="452" y="174" width="56" height="30" fill="#D8AA85"/>
-    <g font-family="system-ui,sans-serif" font-size="14" fill="#EAD5C7">
-      <text x="248" y="194">◀ backend</text>
-      <text x="712" y="194" text-anchor="end">distributed systems ▶</text>
-    </g>
-    <text x="480" y="226" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#4A4554">Software engineer, Jakarta</text>
-    <!-- tategaki signature -->
-    <text x="62" y="70" writing-mode="tb" glyph-orientation-vertical="0" font-family="'Noto Sans JP','IPAPGothic',sans-serif" font-size="16" letter-spacing="8" fill="#EAD5C7" opacity=".55">静かな夜</text>
+    <!-- departure board -->
+    <path d="M64 0V88M240 0V88" stroke="#151E2D" stroke-width="2"/>
+    <rect x="24" y="88" width="256" height="62" rx="4" fill="#151E2D" stroke="#4A4554"/>
+    <circle class="led" cx="40" cy="104" r="3" fill="#D8AA85"/>
+    <g class="msg m1"><text x="52" y="109" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','IPAPGothic',sans-serif" font-size="12" fill="#EAD5C7" opacity=".7">次は</text><text x="40" y="136" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="15" font-weight="600" fill="#D8AA85">Next: backend</text></g>
+    <g class="msg m2"><text x="52" y="109" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','IPAPGothic',sans-serif" font-size="12" fill="#EAD5C7" opacity=".7">その次は</text><text x="40" y="136" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="15" font-weight="600" fill="#D8AA85">Then: microservices</text></g>
+    <g class="msg m3"><text x="52" y="109" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','IPAPGothic',sans-serif" font-size="12" fill="#EAD5C7" opacity=".7">終点</text><text x="40" y="136" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="15" font-weight="600" fill="#D8AA85">Last stop: distributed systems</text></g>
+    <!-- lamp and station sign -->
+    <path d="M340 40h360" stroke="#151E2D" stroke-width="4"/>
+    <path class="lamp" d="M370 44h300l60 210H310z" fill="url(#glow)"/>
+    <path d="M320 230V276M720 230V276" stroke="#151E2D" stroke-width="8"/>
+    <rect x="300" y="78" width="440" height="160" rx="5" fill="#EAD5C7"/>
+    <text x="520" y="110" text-anchor="middle" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','IPAPGothic',sans-serif" font-size="15" letter-spacing="6" fill="#4A4554">ブラント・ソードマン</text>
+    <text x="520" y="156" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="42" font-weight="700" letter-spacing="-.5" fill="#151E2D">Blunt Swordman</text>
+    <rect x="300" y="174" width="440" height="30" fill="#202A3B"/>
+    <rect x="492" y="174" width="56" height="30" fill="#D8AA85"/>
+    <path d="M324 182l-9 7 9 7z M716 182l9 7-9 7z" fill="#EAD5C7"/>
+    <text x="332" y="194" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="14" fill="#EAD5C7">backend</text>
+    <text x="708" y="194" text-anchor="end" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="14" fill="#EAD5C7">distributed systems</text>
+    <text x="520" y="226" text-anchor="middle" font-family="system-ui,-apple-system,'Segoe UI',sans-serif" font-size="14" fill="#4A4554">Software engineer, Jakarta</text>
+    <rect class="dim" x="300" y="78" width="440" height="160" rx="5" fill="#151E2D"/>
+    <text x="928" y="70" writing-mode="tb" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','IPAPGothic',sans-serif" font-size="16" letter-spacing="8" fill="#EAD5C7" opacity=".55">静かな夜</text>
   </g>
 </svg>
