@@ -18,8 +18,11 @@ No colors outside this table.
 
 - No ALL-CAPS labels and no section numbering. Numbering appears only where the content is a real sequence.
 - Body text in 720-wide SVGs is 17px (notes and station codes 13–14px), so it stays readable when GitHub scales them down on mobile.
-- Motion lives only in the hero: the lamp flickers on once, then the departure board cycles its three stops, a train crosses the elevated line every 18 s, and a few stars and windows twinkle. All of it stops under `prefers-reduced-motion`, leaving a complete still frame. GitHub shows README SVGs as images, so hover and click inside them do nothing; the whole hero links to the portfolio instead.
-- Badges: Shields `flat-square`, Panel background; social logos in Paper, languages and tools in Amber.
+- Motion, by asset. All of it stops under `prefers-reduced-motion`, leaving a complete still frame. GitHub shows README SVGs as images, so hover and click inside them do nothing; the hero links to the portfolio instead.
+  - Hero: the lamp flickers on once, the departure board cycles its three stops, a train crosses the elevated line every 18 s, stars and windows twinkle.
+  - Commuter pass: chips check in one by one, the route arrows shuttle back and forth, and every 9 s the pass taps the reader (ripple, ピッ, gloss sweep).
+  - Timetable (generated): cars arrive into each year row, language lines draw in, and the current year's LED blinks while a light runs along its row.
+- Badges: Shields `flat-square`, Panel background, social logos in Paper. Language and editor icons on the pass come from Simple Icons (CC0) in Amber; Java uses a drawn coffee cup because Simple Icons has no Java mark.
 - The portrait on the commuter pass is `makise_kurisu.jpg` remapped to the palette and embedded as base64, because SVGs loaded as images cannot fetch other files. The other originals stay in `assets/`.
 - SVG text uses the viewer's system fonts. The katakana on the sign needs a Japanese font, which Windows, macOS, iOS and Android ship by default.
 

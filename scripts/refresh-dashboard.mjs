@@ -4,7 +4,7 @@ function render(repos,date) {
   // Timetable (jikokuhyō) layout: one row per year, one departure block per repository last pushed that year.
   const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]));
   const ink="#151e2d",panel="#202a3b",twilight="#4a4554",amber="#d8aa85",paper="#ead5c7";
-  const lineStyles=[[amber,""],[paper,""],[twilight,""],[amber,"6 5"],[paper,"6 5"]];
+  const lineStyles=[[amber,1],[paper,1],[twilight,1],[amber,.55],[paper,.55]];
   const langs={}; for(const r of repos) if(r.language) langs[r.language]=(langs[r.language]||0)+1;
   const ordered=Object.entries(langs).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));
   const top=ordered.slice(0,4);if(ordered.length>4) top.push(["Other",ordered.slice(4).reduce((n,x)=>n+x[1],0)]);
@@ -17,13 +17,29 @@ function render(repos,date) {
   const W=720, rowH=48, top0=78;
   const rows=years.map((y,i)=>{const yy=top0+i*rowH, n=counts[i];
     const cars=Array.from({length:n},(_,k)=>`<rect x="${132+k*40}" y="${yy+12}" width="34" height="20" rx="3" fill="${paper}"/><path d="M${138+k*40} ${yy+18}h8v6h-8zM${150+k*40} ${yy+18}h8v6h-8z" fill="${ink}"/>`).join("");
-    return `<rect x="24" y="${yy}" width="88" height="${rowH-4}" rx="3" fill="${i===4?amber:panel}"/><text x="68" y="${yy+27}" font-size="20" font-weight="700" text-anchor="middle" fill="${i===4?ink:amber}">${y}</text><path d="M112 ${yy+rowH-2}H${W-24}" stroke="${twilight}"/>${cars||`<text x="132" y="${yy+27}" font-size="17" fill="${twilight}">no departures</text>`}<text x="${W-24}" y="${yy+27}" font-size="17" text-anchor="end" fill="${paper}">${n}</text>`}).join("");
+    const now=i===4, delay=(.3+i*.22).toFixed(2);
+    return `<rect x="24" y="${yy}" width="88" height="${rowH-4}" rx="3" fill="${now?amber:panel}"/>${now?`<circle class="led" cx="34" cy="${yy+21}" r="3" fill="${ink}"/>`:""}<text x="68" y="${yy+27}" font-size="20" font-weight="700" text-anchor="middle" fill="${now?ink:amber}">${y}</text><path d="M112 ${yy+rowH-2}H${W-24}" stroke="${twilight}"/>${now?`<circle class="run" cx="112" cy="${yy+rowH-2}" r="3" fill="${amber}"/>`:""}<g class="arrive" style="animation-delay:${delay}s">${cars||`<text x="132" y="${yy+27}" font-size="17" fill="${paper}" fill-opacity=".55">no departures</text>`}</g><text class="fade" style="animation-delay:${(+delay+.8).toFixed(2)}s" x="${W-24}" y="${yy+27}" font-size="17" text-anchor="end" fill="${paper}">${n}</text>`}).join("");
   const ly=top0+5*rowH+58;
-  const lines=top.map(([lang,n],i)=>{const y=ly+i*30, len=360*n/Math.max(1,top[0][1]);const [c,d]=lineStyles[i];
-    return `<text x="24" y="${y+5}" font-size="17" fill="${paper}">${esc(lang)}</text><path d="M160 ${y}H${160+len}" stroke="${c}" stroke-width="6" stroke-linecap="round"${d?` stroke-dasharray="${d}"`:""}/><circle cx="${160+len}" cy="${y}" r="7" fill="${ink}" stroke="${c}" stroke-width="3"/><text x="${W-24}" y="${y+5}" font-size="17" text-anchor="end" fill="${paper}">${plural(n,"repo")}</text>`}).join("");
+  const lines=top.map(([lang,n],i)=>{const y=ly+i*30, len=360*n/Math.max(1,top[0][1]);const [c,o]=lineStyles[i], delay=1.6+i*.2;
+    return `<text x="24" y="${y+5}" font-size="17" fill="${paper}">${esc(lang)}</text><path class="ln" style="animation-delay:${delay.toFixed(1)}s" pathLength="1" d="M160 ${y}H${160+len}" stroke="${c}" stroke-opacity="${o}" stroke-width="6" stroke-linecap="round"/><circle class="pop" style="animation-delay:${(delay+.8).toFixed(1)}s" cx="${160+len}" cy="${y}" r="7" fill="${ink}" stroke="${c}" stroke-opacity="${o}" stroke-width="3"/><text x="${W-24}" y="${y+5}" font-size="17" text-anchor="end" fill="${paper}">${plural(n,"repo")}</text>`}).join("");
   const H=ly+top.length*30+50;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="title desc">
 <title id="title">Repository timetable</title><desc id="desc">${repos.length} original public repositories, ${stars} stars. Repositories by year of most recent push: ${years.map((y,i)=>y+" "+counts[i]).join(", ")}${older?", earlier "+older:""}. Primary languages: ${esc(ordered.map(([l,n])=>l+" "+n).join(", "))}. Snapshot ${esc(date)}.</desc>
+<style>
+.arrive{animation:arrive 1.1s cubic-bezier(.15,.7,.25,1) both}
+@keyframes arrive{from{opacity:0;transform:translateX(560px)}to{opacity:1;transform:none}}
+.fade{animation:fade .5s ease-out both}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.ln{stroke-dasharray:1 1;animation:draw 1s cubic-bezier(.3,.7,.3,1) both}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop .4s cubic-bezier(.3,1.6,.5,1) both}
+@keyframes pop{from{transform:scale(0)}to{transform:none}}
+.led{animation:led 1.2s steps(1) 2s infinite both}
+@keyframes led{0%{opacity:1}50%{opacity:.15}}
+.run{opacity:0;animation:run 8s ease-in-out 3s infinite both}
+@keyframes run{0%{opacity:0;transform:none}4%{opacity:1}46%{opacity:1;transform:translateX(${W-136}px)}50%,100%{opacity:0;transform:translateX(${W-136}px)}}
+@media (prefers-reduced-motion:reduce){.arrive,.fade,.ln,.pop,.led,.run{animation:none}.run{display:none}}
+</style>
 <g font-family="system-ui,-apple-system,'Segoe UI',sans-serif">
 <rect width="${W}" height="${H}" rx="12" fill="${ink}"/>
 <text x="24" y="52" font-size="17" fill="${amber}">${plural(repos.length,"public repository","public repositories")}, ${plural(stars,"star")}. One car per repository, by year of last push.</text>
