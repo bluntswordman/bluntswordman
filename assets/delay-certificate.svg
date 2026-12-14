@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="370" viewBox="0 0 720 370" role="img" aria-labelledby="title desc">
+<title id="title">Delay certificate, a self-roast</title><desc id="desc">Delayed by 0 days. Last push was today, which is suspicious. Causes: Go is on the commuter pass. Public Go repositories: 0. 4 stars across 8 repositories. Michelin is not calling. One repository was last pushed in 2022. It is still on the platform. Issued 2026-12-14 from public GitHub data.</desc>
+<style>
+.line{animation:print .45s ease-out both}
+@keyframes print{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}
+.stamp{transform-box:fill-box;transform-origin:center;animation:stamp 10s cubic-bezier(.3,1.4,.5,1) 1.6s infinite both}
+@keyframes stamp{0%{opacity:0;transform:scale(1.7) rotate(-12deg)}5%,92%{opacity:1;transform:scale(1) rotate(-12deg)}97%,100%{opacity:0;transform:scale(1.15) rotate(-12deg)}}
+@media (prefers-reduced-motion:reduce){.line,.stamp{animation:none}}
+</style>
+<rect x="8" y="8" width="704" height="354" rx="6" fill="#ead5c7" stroke="#4a4554" stroke-opacity=".6"/>
+<path d="M8 40H712" stroke="#4a4554" stroke-dasharray="2 6" stroke-linecap="round" stroke-width="2"/>
+<circle cx="8" cy="40" r="8" fill="#151e2d"/><circle cx="712" cy="40" r="8" fill="#151e2d"/>
+<g font-family="system-ui,-apple-system,'Segoe UI',sans-serif">
+<text x="40" y="76" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','IPAPGothic',sans-serif" font-size="15" letter-spacing="6" fill="#4a4554">遅延証明書</text>
+<text x="40" y="112" font-size="26" font-weight="700" fill="#151e2d">Delay certificate</text>
+<text x="40" y="144" font-size="17" fill="#151e2d">Delayed by 0 days. Last push was today, which is suspicious.</text>
+<path d="M40 164H680" stroke="#4a4554" stroke-opacity=".5"/>
+<text x="40" y="194" font-size="15" fill="#4a4554">Cause of delay</text>
+<text class="line" style="animation-delay:0.50s" x="40" y="230" font-size="17" fill="#151e2d"><tspan fill="#4a4554">・</tspan>Go is on the commuter pass. Public Go repositories: 0.</text><text class="line" style="animation-delay:0.85s" x="40" y="264" font-size="17" fill="#151e2d"><tspan fill="#4a4554">・</tspan>4 stars across 8 repositories. Michelin is not calling.</text><text class="line" style="animation-delay:1.20s" x="40" y="298" font-size="17" fill="#151e2d"><tspan fill="#4a4554">・</tspan>One repository was last pushed in 2022. It is still on the platform.</text>
+<text x="40" y="342" font-size="14" fill="#4a4554">Issued 2026-12-14 at Blunt Swordman station. Valid for one laugh.</text>
+<g class="stamp" transform="rotate(-12 622 110)">
+<circle cx="622" cy="110" r="46" fill="#d8aa85" fill-opacity=".92" stroke="#151e2d" stroke-width="2.5"/>
+<circle cx="622" cy="110" r="38" fill="none" stroke="#151e2d" stroke-width="1.2"/>
+<text x="622" y="102" text-anchor="middle" font-size="13" font-weight="700" fill="#151e2d">BLUNT</text>
+<text x="622" y="122" text-anchor="middle" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','IPAPGothic',sans-serif" font-size="18" font-weight="700" fill="#151e2d">駅</text>
+<text x="622" y="138" text-anchor="middle" font-size="10" fill="#151e2d">2026.12.14</text>
+</g>
+</g></svg>

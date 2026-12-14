@@ -19,6 +19,12 @@ I build reliable backend services, microservices and distributed systems, and I 
 
 <sub>Counts repositories, not commits or code volume. For day-by-day activity see the [contribution graph](https://github.com/bluntswordman#js-contribution-activity).</sub>
 
+## Roast
+
+<img src="assets/delay-certificate.svg" width="100%" alt="Delay certificate, a self-roast generated from the same public data as the timetable" />
+
+<sub>Generated weekly from public repository data. For a harsher, AI-written roast, see [GitRoasted](https://gitroasted.netlify.app/dashboard?username=bluntswordman).</sub>
+
 ## After hours
 
 Anime, curiosity, and the last train home. A little fiction goes a long way. Say hello through the [contact form](https://mein-gehirn.tech#contact).

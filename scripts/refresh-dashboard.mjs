@@ -49,6 +49,63 @@ ${lines||`<text x="24" y="${ly+5}" font-size="17" fill="${paper}">No classified 
 <text x="24" y="${H-20}" font-size="14" fill="${paper}" fill-opacity=".7">Forks excluded${older?", "+older+" pushed before "+years[0]:""}. Updated ${esc(date)} from public GitHub data.</text>
 </g></svg>\n`;
 }
+// Languages shown on assets/commuter-pass.svg. The roast checks them against public repositories.
+const passLanguages = ["TypeScript", "Go", "Java"];
+
+function renderRoast(repos,date) {
+  // Delay certificate (chien shōmeisho): a self-roast built only from the same public data as the timetable.
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"}[c]));
+  const ink="#151e2d",twilight="#4a4554",amber="#d8aa85",paper="#ead5c7";
+  const JP="'Noto Sans JP','Hiragino Sans','Yu Gothic','IPAPGothic',sans-serif";
+  const n=repos.length, stars=repos.reduce((a,r)=>a+(r.stargazers_count||0),0);
+  const langs={}; for(const r of repos) if(r.language) langs[r.language]=(langs[r.language]||0)+1;
+  const unclassified=repos.filter(r=>!r.language).length;
+  const pushed=repos.map(r=>r.pushed_at).filter(Boolean).sort();
+  const last=pushed.at(-1), first=pushed[0];
+  const days=last?Math.max(0,Math.floor((Date.parse(date)-Date.parse(last.slice(0,10)))/864e5)):null;
+  const delay=days===null?"No public pushes yet. The train never left the depot."
+    :days===0?"Delayed by 0 days. Last push was today, which is suspicious."
+    :days===1?"Delayed by 1 day since the last push."
+    :`Delayed by ${days} days since the last push.`;
+  const s=(k,one,many=one+"s")=>k+" "+(k===1?one:many);
+  const causes=[];
+  for(const l of passLanguages) if(!langs[l]) causes.push(`${l} is on the commuter pass. Public ${l} repositories: 0.`);
+  if(n&&stars/n<1) causes.push(`${s(stars,"star")} across ${s(n,"repository","repositories")}. Michelin is not calling.`);
+  else if(n) causes.push(`${s(stars,"star")} across ${s(n,"repository","repositories")}. Fine, that one is not a roast.`);
+  if(first&&Number(first.slice(0,4))<Number(date.slice(0,4))-2) causes.push(`One repository was last pushed in ${first.slice(0,4)}. It is still on the platform.`);
+  if(unclassified) causes.push(`${s(unclassified,"repository","repositories")} with no language GitHub can identify. Same.`);
+  const top=causes.slice(0,3);
+  const W=720, y0=230, H=y0+Math.max(0,top.length-1)*34+72, sx=622, sy=110;
+  const lines=top.map((c,i)=>`<text class="line" style="animation-delay:${(.5+i*.35).toFixed(2)}s" x="40" y="${y0+i*34}" font-size="17" fill="${ink}"><tspan fill="${twilight}">・</tspan>${esc(c)}</text>`).join("");
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="title desc">
+<title id="title">Delay certificate, a self-roast</title><desc id="desc">${esc(delay)} Causes: ${esc(top.join(" "))} Issued ${esc(date)} from public GitHub data.</desc>
+<style>
+.line{animation:print .45s ease-out both}
+@keyframes print{from{opacity:0;transform:translateX(-10px)}to{opacity:1;transform:none}}
+.stamp{transform-box:fill-box;transform-origin:center;animation:stamp 10s cubic-bezier(.3,1.4,.5,1) 1.6s infinite both}
+@keyframes stamp{0%{opacity:0;transform:scale(1.7) rotate(-12deg)}5%,92%{opacity:1;transform:scale(1) rotate(-12deg)}97%,100%{opacity:0;transform:scale(1.15) rotate(-12deg)}}
+@media (prefers-reduced-motion:reduce){.line,.stamp{animation:none}}
+</style>
+<rect x="8" y="8" width="${W-16}" height="${H-16}" rx="6" fill="${paper}" stroke="${twilight}" stroke-opacity=".6"/>
+<path d="M8 40H${W-8}" stroke="${twilight}" stroke-dasharray="2 6" stroke-linecap="round" stroke-width="2"/>
+<circle cx="8" cy="40" r="8" fill="${ink}"/><circle cx="${W-8}" cy="40" r="8" fill="${ink}"/>
+<g font-family="system-ui,-apple-system,'Segoe UI',sans-serif">
+<text x="40" y="76" font-family="${JP}" font-size="15" letter-spacing="6" fill="${twilight}">遅延証明書</text>
+<text x="40" y="112" font-size="26" font-weight="700" fill="${ink}">Delay certificate</text>
+<text x="40" y="144" font-size="17" fill="${ink}">${esc(delay)}</text>
+<path d="M40 164H${W-40}" stroke="${twilight}" stroke-opacity=".5"/>
+<text x="40" y="${y0-36}" font-size="15" fill="${twilight}">Cause of delay</text>
+${lines}
+<text x="40" y="${H-28}" font-size="14" fill="${twilight}">Issued ${esc(date)} at Blunt Swordman station. Valid for one laugh.</text>
+<g class="stamp" transform="rotate(-12 ${sx} ${sy})">
+<circle cx="${sx}" cy="${sy}" r="46" fill="${amber}" fill-opacity=".92" stroke="${ink}" stroke-width="2.5"/>
+<circle cx="${sx}" cy="${sy}" r="38" fill="none" stroke="${ink}" stroke-width="1.2"/>
+<text x="${sx}" y="${sy-8}" text-anchor="middle" font-size="13" font-weight="700" fill="${ink}">BLUNT</text>
+<text x="${sx}" y="${sy+12}" text-anchor="middle" font-family="${JP}" font-size="18" font-weight="700" fill="${ink}">駅</text>
+<text x="${sx}" y="${sy+28}" text-anchor="middle" font-size="10" fill="${ink}">${esc(date.replaceAll("-","."))}</text>
+</g>
+</g></svg>\n`;
+}
 const owner = "bluntswordman";
 const headers = { Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28" };
 if (process.env.GITHUB_TOKEN) headers.Authorization = "Bearer " + process.env.GITHUB_TOKEN;
@@ -61,4 +118,6 @@ for (let page = 1; ; page++) {
   repos.push(...batch.filter(r => !r.private && !r.fork && r.owner?.login?.toLowerCase() === owner));
   if (batch.length < 100) break;
 }
-writeFileSync(new URL("../assets/timetable.svg", import.meta.url), render(repos,new Date().toISOString().slice(0,10)));
+const today = new Date().toISOString().slice(0,10);
+writeFileSync(new URL("../assets/timetable.svg", import.meta.url), render(repos,today));
+writeFileSync(new URL("../assets/delay-certificate.svg", import.meta.url), renderRoast(repos,today));
