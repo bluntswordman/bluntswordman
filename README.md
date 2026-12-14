@@ -1,35 +1,58 @@
-![An anime-inspired dusk cityscape in muted indigo and amber](assets/quiet-dusk.svg)
+<div align="center">
+  <img src="assets/quiet-dusk.svg" width="100%" alt="Blunt Swordman — software engineering after hours, illustrated dusk cityscape" />
 
-# Blunt Swordman
+  <h1>Blunt Swordman</h1>
+  <p><b>Software Engineer</b> · Jakarta, Indonesia</p>
 
-**Software Engineer · Jakarta, Indonesia**
+  <a href="https://mein-gehirn.tech"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-202a3b?style=for-the-badge&amp;logo=firefoxbrowser&amp;logoColor=d8aa85" /></a>
+  <a href="https://www.linkedin.com/in/bedy-briliant-wijaya/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-202a3b?style=for-the-badge&amp;logo=linkedin&amp;logoColor=ead5c7" /></a>
+  <a href="https://gitlab.com/bluntswordman"><img alt="GitLab" src="https://img.shields.io/badge/GitLab-202a3b?style=for-the-badge&amp;logo=gitlab&amp;logoColor=d8aa85" /></a>
+</div>
 
-I’m interested in building reliable software, with a focus on backend engineering, microservices, and distributed systems.
+<img src="assets/chapter-divider.svg" width="100%" alt="" />
 
-[Portfolio](https://mein-gehirn.tech) · [LinkedIn](https://www.linkedin.com/in/bedy-briliant-wijaya/) · [GitLab](https://gitlab.com/bluntswordman)
+## 01 / Engineering
 
-## Engineering
+<img align="right" src="assets/makise_kurisu.jpg" width="145" alt="Anime character artwork from the profile archive" />
 
-| Focus | Stack |
-| :-- | :-- |
-| Languages | TypeScript · Go · Java |
-| Systems | Backend engineering · Microservices · Distributed systems |
-| Tooling | Zed |
+I build software with an interest in reliable backend services, microservices, and distributed systems. Always curious about how things work beneath the surface.
 
-## Project links
+**Languages**
 
-- [Super Apps Presisi](https://play.google.com/store/apps/details?id=superapps.polri.presisi.presisi)
-- [Protokol Palembang](https://protokol.palembang.go.id)
-- [Kuatbaca](https://kuatbaca.com)
+<p>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,go,java&amp;theme=dark" alt="TypeScript, Go, Java" height="48" /></a>
+</p>
 
-[More projects and work →](https://mein-gehirn.tech#work)
+**Tooling**
 
-## Beyond the code
+<img src="https://img.shields.io/badge/Zed-202a3b?style=for-the-badge&amp;logo=zedindustries&amp;logoColor=d8aa85" alt="Zed editor" />
 
-Anime, curiosity, and the habit of learning something new. A little fiction goes a long way.
+<br clear="both" />
 
-<sub>After hours · [Anime artwork](assets/makise_kurisu.jpg) · [Instagram](https://www.instagram.com/_brln.by/)</sub>
+<img src="assets/focus-map.svg" width="100%" alt="Engineering focus: backend, microservices and distributed systems" />
 
----
+<img src="assets/chapter-divider.svg" width="100%" alt="" />
 
-<sub>BLUNT SWORDMAN / [Get in touch](https://mein-gehirn.tech#contact)</sub>
+## 02 / Activity
+
+<div align="center">
+  <a href="https://github.com/bluntswordman"><img width="49%" src="https://ghstats.dev/api/card?username=bluntswordman&amp;theme=kanagawa&amp;bg=151e2d&amp;text=ead5c7&amp;title_color=d8aa85&amp;icon_color=d8aa85&amp;border_color=4a4554&amp;border_radius=10&amp;custom_title=GitHub%20activity&amp;size=compact&amp;compact_count=4" alt="GitHub activity statistics" /></a>
+  <a href="https://github.com/bluntswordman?tab=repositories"><img width="49%" src="https://ghstats.dev/api/langs?username=bluntswordman&amp;theme=kanagawa&amp;bg=151e2d&amp;text=ead5c7&amp;title_color=d8aa85&amp;icon_color=d8aa85&amp;border_color=4a4554&amp;border_radius=10&amp;layout=bar&amp;max_langs=5&amp;custom_title=Repository%20languages" alt="Public repository language distribution" /></a>
+
+  <a href="https://github.com/bluntswordman"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bluntswordman&amp;bg_color=151e2d&amp;color=ead5c7&amp;title_color=d8aa85&amp;line=d8aa85&amp;point=ead5c7&amp;area=true&amp;area_color=4a4554&amp;border_color=4a4554&amp;radius=10&amp;height=240&amp;custom_title=Contribution%20timeline" alt="GitHub contribution timeline" /></a>
+</div>
+
+<sub>Live public GitHub activity and repository language mix; language usage is not a measure of proficiency.</sub>
+
+<img src="assets/chapter-divider.svg" width="100%" alt="" />
+
+## 03 / After hours
+
+Anime, curiosity, and lifelong learning. A little fiction goes a long way.
+
+<div align="center">
+  <a href="https://www.instagram.com/_brln.by/"><img src="https://img.shields.io/badge/Instagram-202a3b?style=flat-square&amp;logo=instagram&amp;logoColor=d8aa85" alt="Instagram" /></a>
+  <a href="https://mein-gehirn.tech#contact"><img src="https://img.shields.io/badge/Contact-202a3b?style=flat-square&amp;logo=maildotru&amp;logoColor=ead5c7" alt="Contact" /></a>
+
+  <sub>BLUNT SWORDMAN / 静かな夜 (quiet night)</sub>
+</div>

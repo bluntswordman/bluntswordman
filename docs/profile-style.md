@@ -1,24 +1,34 @@
-# Profile visual direction — Quiet dusk
+# Quiet Dusk / v2 — anime-inspired engineering dashboard
 
-The profile should read as a software engineer's portfolio first and an anime fan's personal space second.
+## Visual direction
 
-## Visual system
+Engineer-first, expressive rather than sparse. Combine a cinematic title card, a single character cameo, restrained badges, an engineering focus diagram and live activity data. No project listing.
 
 | Token | Value |
 | --- | --- |
 | Ink | `#151e2d` |
+| Panel | `#202a3b` |
 | Twilight | `#4a4554` |
-| Muted amber | `#d8aa85` |
+| Amber | `#d8aa85` |
 | Paper | `#ead5c7` |
 
-Use these colors in artwork, not custom README CSS. Let GitHub handle text contrast, fonts, spacing, and light/dark themes.
+## Components
 
-- Keep one cinematic, static visual at the top. Anime cues: cel shading, silhouettes, quiet city scenes, and restrained color.
-- Use native Markdown headings, text, links and a compact stack table. Avoid rainbow badges, typing effects, counters, and animated widgets unless there is a clear functional benefit.
-- Keep the identity, engineering focus and professional links above the fold; keep hobbies and informal links at the end.
-- Prefer local assets with descriptive alt text. Original artwork should be self-contained, free of scripts or external resources. The previous character images remain archived in `assets/`.
-- Do not invent project responsibilities, impact metrics, employment, or qualifications. Verify those before adding them.
-- Use concise English to keep the established language of the profile.
-- Before merging changes, preview the README on GitHub in light and dark modes, check narrow-screen readability, and verify links.
+- Original local SVGs: quiet-dusk, chapter-divider, focus-map. Keep static SVG self-contained and descriptive.
+- Skill Icons for TypeScript, Go and Java; Shields.io for social links and Zed.
+- GHStats for public activity and repository language bars; GitHub Readme Activity Graph for contribution timeline. Match the local palette; never treat language percentages as skill scores.
+- One existing anime character image as a supporting cameo. Keep the other originals in assets.
+- Native Markdown/HTML attributes only; no inline CSS, scripts or fabricated numbers.
+- On narrow screens, inspect the paired stats cards and character wrap; if readability suffers, stack cards at full width.
 
-The new banner is an original SVG illustration. No new runtime dependencies or workflow changes are required.
+## References
+
+- https://zzetao.github.io/awesome-github-profile/ (gallery; underlying repository reviewed)
+- https://github.com/abhisheknaiidu/awesome-github-profile-readme (anime, icons, dynamic layouts)
+- https://github.com/tandpfun/skill-icons
+- https://github.com/rowkav09/GitHub-profile-stats
+- https://github.com/Ashutosh00710/github-readme-activity-graph
+
+## Maintenance
+
+External images depend on provider availability and caching. Check rendering before merge; use native GitHub activity as fallback if providers fail. No tokens, secrets, new workflows or project claims are required.
