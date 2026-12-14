@@ -19,6 +19,10 @@ I build reliable backend services, microservices and distributed systems, and I 
 
 <sub>Counts repositories, not commits or code volume. For day-by-day activity see the [contribution graph](https://github.com/bluntswordman#js-contribution-activity).</sub>
 
+## Announced to an empty platform
+
+<a href="https://gitroasted.netlify.app/dashboard?username=bluntswordman"><img src="assets/roast-announcement.svg" width="100%" alt="Roast by GitRoasted, read out as a station announcement: Four stars on ten public repositories is not an open-source contribution; it is a cry for help from your IDE. You claim ‘All About Ruby’ while your top languages are Java and JavaScript, like a man describing his wedding ring as ‘mostly gold’ while wearing a plastic tube. Your commit history is so empty I can hear the echo of your own incompetence bouncing off the void." /></a>
+
 ## After hours
 
 Anime, curiosity, and the last train home. A little fiction goes a long way. Say hello through the [contact form](https://mein-gehirn.tech#contact).

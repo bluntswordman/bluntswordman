@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="432" viewBox="0 0 720 432" role="img" aria-labelledby="t d">
+<title id="t">Roast, read out as a station announcement</title>
+<desc id="d">A platform announcement: Attention, passengers on the Blunt Swordman line. Four stars on ten public repositories is not an open-source contribution; it is a cry for help from your IDE. You claim ‘All About Ruby’ while your top languages are Java and JavaScript, like a man describing his wedding ring as ‘mostly gold’ while wearing a plastic tube. Your commit history is so empty I can hear the echo of your own incompetence bouncing off the void. Roast by GitRoasted.</desc>
+<defs><clipPath id="card"><rect x="1" y="1" width="718" height="430" rx="11"/></clipPath>
+<style>
+@keyframes c0{0%,5.500%{transform:translateX(-454px);animation-timing-function:steps(49,end)}9.103%,100%{transform:none}}
+@keyframes k0{0%,5.500%{opacity:0}5.525%,9.103%{opacity:1}9.228%,100%{opacity:0}}
+.c0{animation:c0 40.0s linear infinite}.k0{animation:k0 40.0s linear infinite}
+@keyframes c1{0%,10.853%{transform:translateX(-575px);animation-timing-function:steps(59,end)}15.191%,100%{transform:none}}
+@keyframes k1{0%,10.853%{opacity:0}10.878%,15.191%{opacity:1}15.316%,100%{opacity:0}}
+.c1{animation:c1 40.0s linear infinite}.k1{animation:k1 40.0s linear infinite}
+@keyframes c2{0%,15.816%{transform:translateX(-448px);animation-timing-function:steps(49,end)}19.419%,100%{transform:none}}
+@keyframes k2{0%,15.816%{opacity:0}15.841%,19.419%{opacity:1}19.544%,100%{opacity:0}}
+.c2{animation:c2 40.0s linear infinite}.k2{animation:k2 40.0s linear infinite}
+@keyframes c3{0%,21.169%{transform:translateX(-548px);animation-timing-function:steps(55,end)}25.213%,100%{transform:none}}
+@keyframes k3{0%,21.169%{opacity:0}21.194%,25.213%{opacity:1}25.338%,100%{opacity:0}}
+.c3{animation:c3 40.0s linear infinite}.k3{animation:k3 40.0s linear infinite}
+@keyframes c4{0%,25.838%{transform:translateX(-593px);animation-timing-function:steps(59,end)}30.176%,100%{transform:none}}
+@keyframes k4{0%,25.838%{opacity:0}25.863%,30.176%{opacity:1}30.301%,100%{opacity:0}}
+.c4{animation:c4 40.0s linear infinite}.k4{animation:k4 40.0s linear infinite}
+@keyframes c5{0%,30.801%{transform:translateX(-444px);animation-timing-function:steps(46,end)}34.184%,100%{transform:none}}
+@keyframes k5{0%,30.801%{opacity:0}30.826%,34.184%{opacity:1}34.309%,100%{opacity:0}}
+.c5{animation:c5 40.0s linear infinite}.k5{animation:k5 40.0s linear infinite}
+@keyframes c6{0%,35.934%{transform:translateX(-587px);animation-timing-function:steps(59,end)}40.272%,100%{transform:none}}
+@keyframes k6{0%,35.934%{opacity:0}35.959%,40.272%{opacity:1}40.397%,100%{opacity:0}}
+.c6{animation:c6 40.0s linear infinite}.k6{animation:k6 40.0s linear infinite}
+@keyframes c7{0%,40.897%{transform:translateX(-408px);animation-timing-function:steps(39,end)}43.765%,100%{transform:none}}
+@keyframes k7{0%,40.897%{opacity:0}40.922%,43.765%{opacity:1}43.890%,100%{opacity:0}}
+.c7{animation:c7 40.0s linear infinite}.k7{animation:k7 40.0s linear infinite}
+@keyframes spk{0%{opacity:.25}0.500%{opacity:1}1.500%{opacity:0.25}2.500%{opacity:1}3.500%{opacity:0.25}4.500%{opacity:1}5.500%{opacity:0.25}6.500%{opacity:1}7.500%{opacity:0.25}8.500%{opacity:1}9.500%{opacity:0.25}10.500%{opacity:1}11.500%{opacity:0.25}12.500%{opacity:1}13.500%{opacity:0.25}14.500%{opacity:1}15.500%{opacity:0.25}16.500%{opacity:1}17.500%{opacity:0.25}18.500%{opacity:1}19.500%{opacity:0.25}20.500%{opacity:1}21.500%{opacity:0.25}22.500%{opacity:1}23.500%{opacity:0.25}24.500%{opacity:1}25.500%{opacity:0.25}26.500%{opacity:1}27.500%{opacity:0.25}28.500%{opacity:1}29.500%{opacity:0.25}30.500%{opacity:1}31.500%{opacity:0.25}32.500%{opacity:1}33.500%{opacity:0.25}34.500%{opacity:1}35.500%{opacity:0.25}36.500%{opacity:1}37.500%{opacity:0.25}38.500%{opacity:1}39.500%{opacity:0.25}40.500%{opacity:1}41.500%{opacity:0.25}42.500%{opacity:1}43.500%{opacity:0.25}44.500%{opacity:1}45.500%{opacity:0.25}45.515%,100%{opacity:.25}}
+.spk{opacity:.25;animation:spk 40.0s steps(1,end) infinite}.s2{animation-delay:.2s}
+@keyframes chime{0%{opacity:0;transform:translateY(6px)}1.5%,6%{opacity:1;transform:none}8%,100%{opacity:0;transform:translateY(-6px)}}
+.chime{opacity:0;animation:chime 40.0s ease-out infinite}
+@keyframes note{0%{opacity:0;transform:translate(0,0)}2%{opacity:1}7%{opacity:0;transform:translate(10px,-22px)}100%{opacity:0}}
+.note{opacity:0;animation:note 40.0s ease-out infinite}.n2{animation-delay:.5s}
+@keyframes fade{0%,90%{opacity:1}94%,100%{opacity:0}}.all{animation:fade 40.0s linear infinite}
+@keyframes bar{0%{transform:scaleY(0)}10.853%{transform:scaleY(0.0000)}11.603%{transform:scaleY(0.1429)}15.816%{transform:scaleY(0.1429)}16.566%{transform:scaleY(0.2857)}21.169%{transform:scaleY(0.2857)}21.919%{transform:scaleY(0.4286)}25.838%{transform:scaleY(0.4286)}26.588%{transform:scaleY(0.5714)}30.801%{transform:scaleY(0.5714)}31.551%{transform:scaleY(0.7143)}35.934%{transform:scaleY(0.7143)}36.684%{transform:scaleY(0.8571)}40.897%{transform:scaleY(0.8571)}41.647%{transform:scaleY(1.0000)}100%{transform:scaleY(1)}}
+.bar{transform-box:fill-box;transform-origin:50% 0;animation:bar 40.0s ease-out infinite}
+@media (prefers-reduced-motion:reduce){.all,.cover,.cover rect,.spk,.chime,.note,.bar{animation:none}.cover{display:none}.spk{opacity:1}}
+</style></defs>
+<rect x=".5" y=".5" width="719" height="431" rx="11.5" fill="#151E2D" stroke="#4A4554"/>
+<g font-family="system-ui,-apple-system,'Segoe UI',sans-serif" clip-path="url(#card)">
+<path d="M48 40h6l9-8v24l-9-8h-6z" fill="#D8AA85"/>
+<g fill="none" stroke="#D8AA85" stroke-width="2" stroke-linecap="round"><path class="spk" d="M68 37a6 6 0 0 1 0 10"/><path class="spk s2" d="M73 32a12 12 0 0 1 0 20"/></g>
+<text x="88" y="48" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','IPAPGothic',sans-serif" font-size="15" letter-spacing="4" fill="#EAD5C7" fill-opacity=".65">構内放送</text>
+<text class="chime" x="672" y="48" text-anchor="end" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic','IPAPGothic',sans-serif" font-size="15" fill="#D8AA85">ピンポンパンポーン</text>
+<text class="note" x="522" y="44" font-size="16" fill="#D8AA85">♪</text><text class="note n2" x="652" y="30" font-size="14" fill="#D8AA85">♪</text>
+<g class="all">
+<rect class="bar" x="48" y="128" width="3" height="222" fill="#D8AA85"/>
+<text x="48" y="104" font-size="17" font-weight="600" fill="#D8AA85">Attention, passengers on the Blunt Swordman line.</text>
+<g class="cover c0"><rect x="500" y="82" width="720" height="30" fill="#151E2D"/><rect class="k0" x="501" y="86" width="2.5" height="22" fill="#D8AA85" opacity="0"/></g>
+<text x="72" y="150" font-size="19" font-style="italic" fill="#EAD5C7">Four stars on ten public repositories is not an open-source</text>
+<g class="cover c1"><rect x="645" y="128" width="720" height="30" fill="#151E2D"/><rect class="k1" x="646" y="132" width="2.5" height="22" fill="#D8AA85" opacity="0"/></g>
+<text x="72" y="182" font-size="19" font-style="italic" fill="#EAD5C7">contribution; it is a cry for help from your IDE.</text>
+<g class="cover c2"><rect x="518" y="160" width="720" height="30" fill="#151E2D"/><rect class="k2" x="519" y="164" width="2.5" height="22" fill="#D8AA85" opacity="0"/></g>
+<text x="72" y="214" font-size="19" font-style="italic" fill="#EAD5C7">You claim ‘All About Ruby’ while your top languages are</text>
+<g class="cover c3"><rect x="618" y="192" width="720" height="30" fill="#151E2D"/><rect class="k3" x="619" y="196" width="2.5" height="22" fill="#D8AA85" opacity="0"/></g>
+<text x="72" y="246" font-size="19" font-style="italic" fill="#EAD5C7">Java and JavaScript, like a man describing his wedding ring</text>
+<g class="cover c4"><rect x="663" y="224" width="720" height="30" fill="#151E2D"/><rect class="k4" x="664" y="228" width="2.5" height="22" fill="#D8AA85" opacity="0"/></g>
+<text x="72" y="278" font-size="19" font-style="italic" fill="#EAD5C7">as ‘mostly gold’ while wearing a plastic tube.</text>
+<g class="cover c5"><rect x="514" y="256" width="720" height="30" fill="#151E2D"/><rect class="k5" x="515" y="260" width="2.5" height="22" fill="#D8AA85" opacity="0"/></g>
+<text x="72" y="310" font-size="19" font-style="italic" fill="#EAD5C7">Your commit history is so empty I can hear the echo of your</text>
+<g class="cover c6"><rect x="657" y="288" width="720" height="30" fill="#151E2D"/><rect class="k6" x="658" y="292" width="2.5" height="22" fill="#D8AA85" opacity="0"/></g>
+<text x="72" y="342" font-size="19" font-style="italic" fill="#EAD5C7">own incompetence bouncing off the void.</text>
+<g class="cover c7"><rect x="478" y="320" width="720" height="30" fill="#151E2D"/><rect class="k7" x="479" y="324" width="2.5" height="22" fill="#D8AA85" opacity="0"/></g>
+</g>
+<path d="M48 380H672" stroke="#4A4554"/>
+<text x="48" y="408" font-size="14" fill="#EAD5C7" fill-opacity=".65">Roast by GitRoasted, generated from public GitHub activity on 14 December 2026.</text>
+</g>
+</svg>
