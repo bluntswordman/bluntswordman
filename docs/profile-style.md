@@ -1,34 +1,31 @@
-# Quiet Dusk / v2 — anime-inspired engineering dashboard
+# Night platform / v3
 
 ## Visual direction
 
-Engineer-first, expressive rather than sparse. Combine a cinematic title card, a single character cameo, restrained badges, an engineering focus diagram and public repository snapshot. No project listing.
+One metaphor across the profile: an engineer catching the last train home. The hero is a Japanese station sign (ekimei-hyō) with a departure board, the intro is a commuter pass (teiki-ken) and repository activity is a timetable (jikokuhyō). The station sign is the one bold element; everything else stays quiet.
 
-| Token | Value |
-| --- | --- |
-| Ink | `#151e2d` |
-| Panel | `#202a3b` |
-| Twilight | `#4a4554` |
-| Amber | `#d8aa85` |
-| Paper | `#ead5c7` |
+| Token | Value | Role |
+| --- | --- | --- |
+| Ink | `#151E2D` | Backgrounds, text on Paper |
+| Panel | `#202A3B` | Badges, secondary blocks |
+| Twilight | `#4A4554` | Dim lines, inactive stations |
+| Amber | `#D8AA85` | Highlights, the current year, the line I work on |
+| Paper | `#EAD5C7` | Main text on dark, the station sign |
 
-## Components
+No colors outside this table.
 
-- Original local SVGs: quiet-dusk, chapter-divider, focus-map. Keep static SVG self-contained and descriptive.
-- Skill Icons for TypeScript, Go and Java; Shields.io for social links and Zed.
-- Local `assets/activity-dashboard.svg` replaces the three unreliable external stats images. Metrics are original public repositories, stars, primary-language repository counts, and last-push year distribution, not a contribution history.
-- One existing anime character image as a supporting cameo. Keep the other originals in assets.
-- Native Markdown/HTML attributes only; no inline CSS, scripts or fabricated numbers.
-- On narrow screens, inspect dashboard text and character wrap. Hero label baseline is y=118 and callout begins at y=145 (27 SVG units).
+## Rules
 
-## References
-
-- https://zzetao.github.io/awesome-github-profile/ (gallery; underlying repository reviewed)
-- https://github.com/abhisheknaiidu/awesome-github-profile-readme (anime, icons, dynamic layouts)
-- https://github.com/tandpfun/skill-icons
-- https://github.com/rowkav09/GitHub-profile-stats
-- https://github.com/Ashutosh00710/github-readme-activity-graph
+- No ALL-CAPS labels and no section numbering. Numbering appears only where the content is a real sequence.
+- Body text in 720-wide SVGs is 17px (notes and station codes 13–14px), so it stays readable when GitHub scales them down on mobile.
+- Motion, by asset. All of it stops under `prefers-reduced-motion`, leaving a complete still frame. GitHub shows README SVGs as images, so hover and click inside them do nothing; the hero links to the portfolio instead.
+  - Hero: the lamp flickers on once, the departure board cycles its three stops, a train crosses the elevated line every 18 s, stars and windows twinkle.
+  - Commuter pass: chips check in one by one, the route arrows shuttle back and forth, and every 9 s the pass taps the reader (ripple, ピッ, gloss sweep).
+  - Timetable (generated): cars arrive into each year row, language lines draw in, and the current year's LED blinks while a light runs along its row.
+- Badges: Shields `flat-square`, Panel background, social logos in Paper. Language and editor icons on the pass come from Simple Icons (CC0) in Amber; Java uses a drawn coffee cup because Simple Icons has no Java mark.
+- The portrait on the commuter pass is `makise_kurisu.jpg` remapped to the palette and embedded as base64, because SVGs loaded as images cannot fetch other files. The other originals stay in `assets/`.
+- SVG text uses the viewer's system fonts. The katakana on the sign needs a Japanese font, which Windows, macOS, iOS and Android ship by default.
 
 ## Maintenance
 
-Regenerate the local SVG with `node scripts/refresh-dashboard.mjs` (Node.js 20+). The weekly workflow refreshes on the default branch after merge; manual dispatch is also available on the default branch. It uses the built-in GitHub token, no custom secrets. If API retrieval fails, the previous SVG remains committed. Other external icons still depend on provider availability. Check rendering before merge.
+`node scripts/refresh-dashboard.mjs` (Node.js 20+) regenerates `assets/timetable.svg` from public GitHub data. The weekly workflow runs on the default branch only and uses the built-in token.
