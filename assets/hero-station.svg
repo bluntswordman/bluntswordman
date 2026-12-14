@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="t d">
+  <title id="t">Blunt Swordman, software engineer in Jakarta</title>
+  <desc id="d">A night train platform drawn as a Japanese station sign. The sign reads Blunt Swordman, with the neighbouring stops backend and distributed systems.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#151E2D"/><stop offset=".85" stop-color="#4A4554"/></linearGradient>
+    <radialGradient id="lamp" cx=".5" cy="0" r="1"><stop offset="0" stop-color="#D8AA85" stop-opacity=".45"/><stop offset="1" stop-color="#D8AA85" stop-opacity="0"/></radialGradient>
+    <clipPath id="c"><rect width="960" height="300" rx="12"/></clipPath>
+    <style>
+      .train{animation:pass 14s cubic-bezier(.45,0,.2,1) 1.2s 1 both}
+      @keyframes pass{from{transform:translateX(-760px)}to{transform:translateX(0)}}
+      @media (prefers-reduced-motion:reduce){.train{animation:none}}
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="960" height="300" fill="url(#sky)"/>
+    <circle cx="820" cy="150" r="58" fill="#D8AA85" opacity=".9"/>
+    <path d="M0 196V182H34V167H62V179H88V160H112V173H136V185H175V170H206V183H227V156H247V169H277V186H322V174H354V184H387V162H413V175H447V185H479V165H503V177H521V156H545V177H581V167H613V185H640V172H670V185H705V167H726V182H761V158H786V175H812V185H842V169H872V181H900V160H921V174H960V300H0Z" fill="#202A3B"/>
+    <path d="M96 167h4m134-3h5m155 7h6m124-7h5m118 14h6m123-12h6m135 1h5" stroke="#D8AA85" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+    <!-- elevated rail with one train, the only motion -->
+    <path d="M0 214H960V220H0Z" fill="#151E2D"/>
+    <g class="train"><path d="M640 196h170l14 9v9H632v-10z" fill="#4A4554"/><path d="M648 200h20v6h-20zM676 200h20v6h-20zM704 200h20v6h-20zM732 200h20v6h-20zM760 200h20v6h-20zM788 200h20v6h-20z" fill="#EAD5C7" opacity=".8"/></g>
+    <!-- platform -->
+    <rect y="276" width="960" height="24" fill="#151E2D"/>
+    <path d="M0 276H960" stroke="#D8AA85" stroke-width="5" stroke-dasharray="14 6"/>
+    <!-- lamp + sign -->
+    <path d="M300 40h360" stroke="#151E2D" stroke-width="4"/>
+    <path d="M330 44h300l60 210H270z" fill="url(#lamp)"/>
+    <path d="M312 230V276M648 230V276" stroke="#151E2D" stroke-width="8"/>
+    <rect x="232" y="78" width="496" height="160" rx="5" fill="#EAD5C7"/>
+    <g font-family="'Noto Sans JP','IPAPGothic',system-ui,sans-serif" text-anchor="middle">
+      <text x="480" y="110" font-size="15" letter-spacing="6" fill="#4A4554">ブラント・ソードマン</text>
+      <text x="480" y="156" font-size="42" font-weight="700" fill="#151E2D" letter-spacing="-.5">Blunt Swordman</text>
+    </g>
+    <rect x="232" y="174" width="496" height="30" fill="#202A3B"/>
+    <rect x="452" y="174" width="56" height="30" fill="#D8AA85"/>
+    <g font-family="system-ui,sans-serif" font-size="14" fill="#EAD5C7">
+      <text x="248" y="194">◀ backend</text>
+      <text x="712" y="194" text-anchor="end">distributed systems ▶</text>
+    </g>
+    <text x="480" y="226" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#4A4554">Software engineer, Jakarta</text>
+    <!-- tategaki signature -->
+    <text x="62" y="70" writing-mode="tb" glyph-orientation-vertical="0" font-family="'Noto Sans JP','IPAPGothic',sans-serif" font-size="16" letter-spacing="8" fill="#EAD5C7" opacity=".55">静かな夜</text>
+  </g>
+</svg>

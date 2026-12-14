@@ -1,34 +1,28 @@
-# Quiet Dusk / v2 — anime-inspired engineering dashboard
+# Night platform / v3
 
 ## Visual direction
 
-Engineer-first, expressive rather than sparse. Combine a cinematic title card, a single character cameo, restrained badges, an engineering focus diagram and public repository snapshot. No project listing.
+One metaphor across the profile: an engineer catching the last train home. The hero is a Japanese station sign (ekimei-hyō), the focus area is a route map (rosenzu) and repository activity is a timetable (jikokuhyō). The station sign is the one bold element; everything else stays quiet.
 
-| Token | Value |
-| --- | --- |
-| Ink | `#151e2d` |
-| Panel | `#202a3b` |
-| Twilight | `#4a4554` |
-| Amber | `#d8aa85` |
-| Paper | `#ead5c7` |
+| Token | Value | Role |
+| --- | --- | --- |
+| Ink | `#151E2D` | Backgrounds, text on Paper |
+| Panel | `#202A3B` | Badges, secondary blocks |
+| Twilight | `#4A4554` | Dim lines, inactive stations |
+| Amber | `#D8AA85` | Highlights, the current year, the line I work on |
+| Paper | `#EAD5C7` | Main text on dark, the station sign |
 
-## Components
+No colors outside this table.
 
-- Original local SVGs: quiet-dusk, chapter-divider, focus-map. Keep static SVG self-contained and descriptive.
-- Skill Icons for TypeScript, Go and Java; Shields.io for social links and Zed.
-- Local `assets/activity-dashboard.svg` replaces the three unreliable external stats images. Metrics are original public repositories, stars, primary-language repository counts, and last-push year distribution, not a contribution history.
-- One existing anime character image as a supporting cameo. Keep the other originals in assets.
-- Native Markdown/HTML attributes only; no inline CSS, scripts or fabricated numbers.
-- On narrow screens, inspect dashboard text and character wrap. Hero label baseline is y=118 and callout begins at y=145 (27 SVG units).
+## Rules
 
-## References
-
-- https://zzetao.github.io/awesome-github-profile/ (gallery; underlying repository reviewed)
-- https://github.com/abhisheknaiidu/awesome-github-profile-readme (anime, icons, dynamic layouts)
-- https://github.com/tandpfun/skill-icons
-- https://github.com/rowkav09/GitHub-profile-stats
-- https://github.com/Ashutosh00710/github-readme-activity-graph
+- No ALL-CAPS labels and no section numbering. Numbering appears only where the content is a sequence (station codes on the route map).
+- Body text in 720-wide SVGs is 17px (notes and station codes 13–14px), so it stays readable when GitHub scales them down on mobile.
+- One motion only: the train in the hero passes once, and is off under `prefers-reduced-motion`.
+- Badges: Shields `flat-square`, Panel background; social logos in Paper, languages and tools in Amber.
+- The cameo is the original portrait remapped to the palette (`assets/cameo-duotone.jpg`). The other originals stay in `assets/`.
+- SVG text uses the viewer's system fonts. The katakana on the sign needs a Japanese font, which Windows, macOS, iOS and Android ship by default.
 
 ## Maintenance
 
-Regenerate the local SVG with `node scripts/refresh-dashboard.mjs` (Node.js 20+). The weekly workflow refreshes on the default branch after merge; manual dispatch is also available on the default branch. It uses the built-in GitHub token, no custom secrets. If API retrieval fails, the previous SVG remains committed. Other external icons still depend on provider availability. Check rendering before merge.
+`node scripts/refresh-dashboard.mjs` (Node.js 20+) regenerates `assets/timetable.svg` from public GitHub data. The weekly workflow runs on the default branch only and uses the built-in token.
