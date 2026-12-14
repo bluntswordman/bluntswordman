@@ -48,8 +48,8 @@
   <text x="29" y="39" font-family="monospace" font-size="13" letter-spacing="2" fill="#d8aa85">PROFILE / 01</text>
   <text x="29" y="68" font-family="system-ui,sans-serif" font-size="28" font-weight="700" fill="#ead5c7">BLUNT SWORDMAN</text>
   <text x="930" y="65" text-anchor="end" font-family="monospace" font-size="12" fill="#c5b4b3">JAKARTA · ID</text>
-  <rect x="28" y="119" width="455" height="89" rx="5" fill="#151e2d" fill-opacity=".93" stroke="#776b76"/>
-  <text x="45" y="145" font-family="monospace" font-size="11" letter-spacing="2" fill="#d8aa85">ENGINEERING / AFTER HOURS</text>
-  <text x="45" y="176" font-family="system-ui,sans-serif" font-size="23" font-weight="600" fill="#ead5c7">Build. Learn. Repeat.</text>
-  <text x="45" y="194" font-family="monospace" font-size="12" fill="#c5b4b3">BACKEND · DISTRIBUTED SYSTEMS</text>
+  <rect x="28" y="145" width="455" height="89" rx="5" fill="#151e2d" fill-opacity=".93" stroke="#776b76"/>
+  <text x="45" y="171" font-family="monospace" font-size="11" letter-spacing="2" fill="#d8aa85">ENGINEERING / AFTER HOURS</text>
+  <text x="45" y="202" font-family="system-ui,sans-serif" font-size="23" font-weight="600" fill="#ead5c7">Build. Learn. Repeat.</text>
+  <text x="45" y="220" font-family="monospace" font-size="12" fill="#c5b4b3">BACKEND · DISTRIBUTED SYSTEMS</text>
 </svg>

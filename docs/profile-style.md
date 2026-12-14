@@ -2,7 +2,7 @@
 
 ## Visual direction
 
-Engineer-first, expressive rather than sparse. Combine a cinematic title card, a single character cameo, restrained badges, an engineering focus diagram and live activity data. No project listing.
+Engineer-first, expressive rather than sparse. Combine a cinematic title card, a single character cameo, restrained badges, an engineering focus diagram and public repository snapshot. No project listing.
 
 | Token | Value |
 | --- | --- |
@@ -16,10 +16,10 @@ Engineer-first, expressive rather than sparse. Combine a cinematic title card, a
 
 - Original local SVGs: quiet-dusk, chapter-divider, focus-map. Keep static SVG self-contained and descriptive.
 - Skill Icons for TypeScript, Go and Java; Shields.io for social links and Zed.
-- GHStats for public activity and repository language bars; GitHub Readme Activity Graph for contribution timeline. Match the local palette; never treat language percentages as skill scores.
+- Local `assets/activity-dashboard.svg` replaces the three unreliable external stats images. Metrics are original public repositories, stars, primary-language repository counts, and last-push year distribution, not a contribution history.
 - One existing anime character image as a supporting cameo. Keep the other originals in assets.
 - Native Markdown/HTML attributes only; no inline CSS, scripts or fabricated numbers.
-- On narrow screens, inspect the paired stats cards and character wrap; if readability suffers, stack cards at full width.
+- On narrow screens, inspect dashboard text and character wrap. Hero label baseline is y=118 and callout begins at y=145 (27 SVG units).
 
 ## References
 
@@ -31,4 +31,4 @@ Engineer-first, expressive rather than sparse. Combine a cinematic title card, a
 
 ## Maintenance
 
-External images depend on provider availability and caching. Check rendering before merge; use native GitHub activity as fallback if providers fail. No tokens, secrets, new workflows or project claims are required.
+Regenerate the local SVG with `node scripts/refresh-dashboard.mjs` (Node.js 20+). The weekly workflow refreshes on the default branch after merge; manual dispatch is also available on the default branch. It uses the built-in GitHub token, no custom secrets. If API retrieval fails, the previous SVG remains committed. Other external icons still depend on provider availability. Check rendering before merge.

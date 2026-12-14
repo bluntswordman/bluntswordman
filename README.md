@@ -36,13 +36,10 @@ I build software with an interest in reliable backend services, microservices, a
 ## 02 / Activity
 
 <div align="center">
-  <a href="https://github.com/bluntswordman"><img width="49%" src="https://ghstats.dev/api/card?username=bluntswordman&amp;theme=kanagawa&amp;bg=151e2d&amp;text=ead5c7&amp;title_color=d8aa85&amp;icon_color=d8aa85&amp;border_color=4a4554&amp;border_radius=10&amp;custom_title=GitHub%20activity&amp;size=compact&amp;compact_count=4" alt="GitHub activity statistics" /></a>
-  <a href="https://github.com/bluntswordman?tab=repositories"><img width="49%" src="https://ghstats.dev/api/langs?username=bluntswordman&amp;theme=kanagawa&amp;bg=151e2d&amp;text=ead5c7&amp;title_color=d8aa85&amp;icon_color=d8aa85&amp;border_color=4a4554&amp;border_radius=10&amp;layout=bar&amp;max_langs=5&amp;custom_title=Repository%20languages" alt="Public repository language distribution" /></a>
-
-  <a href="https://github.com/bluntswordman"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bluntswordman&amp;bg_color=151e2d&amp;color=ead5c7&amp;title_color=d8aa85&amp;line=d8aa85&amp;point=ead5c7&amp;area=true&amp;area_color=4a4554&amp;border_color=4a4554&amp;radius=10&amp;height=240&amp;custom_title=Contribution%20timeline" alt="GitHub contribution timeline" /></a>
+  <a href="https://github.com/bluntswordman?tab=repositories"><img width="100%" src="assets/activity-dashboard.svg" alt="Public repository counts, stars, primary-language distribution and latest push year" /></a>
 </div>
 
-<sub>Live public GitHub activity and repository language mix; language usage is not a measure of proficiency.</sub>
+<sub>Public repository snapshot · language bars count repositories by primary language, not proficiency or code volume. Last-push year is not a contribution count. [GitHub contributions](https://github.com/bluntswordman#js-contribution-activity)</sub>
 
 <img src="assets/chapter-divider.svg" width="100%" alt="" />
 
