@@ -21,9 +21,7 @@ I build reliable backend services, microservices and distributed systems, and I 
 
 ## Roast
 
-<img src="assets/delay-certificate.svg" width="100%" alt="Delay certificate, a self-roast generated from the same public data as the timetable" />
-
-<sub>Generated weekly from public repository data. For a harsher, AI-written roast, see [GitRoasted](https://gitroasted.netlify.app/dashboard?username=bluntswordman).</sub>
+<a href="https://gitroasted.netlify.app/dashboard?username=bluntswordman"><img src="assets/roast-announcement.svg" width="100%" alt="Roast by GitRoasted, read out as a station announcement: Four stars on ten public repositories is not an open-source contribution; it is a cry for help from your IDE. You claim ‘All About Ruby’ while your top languages are Java and JavaScript, like a man describing his wedding ring as ‘mostly gold’ while wearing a plastic tube. Your commit history is so empty I can hear the echo of your own incompetence bouncing off the void." /></a>
 
 ## After hours
 
