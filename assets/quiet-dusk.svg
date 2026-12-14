@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title desc">
+  <title id="title">Quiet dusk</title>
+  <desc id="desc">A stylized anime-inspired evening cityscape, with a muted amber sun, layered rooftops, overhead wires and the silhouette of a distant train.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="960" height="224" rx="12"/></clipPath>
+    <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#151e2d"/>
+      <stop offset="1" stop-color="#4a4554"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#efd0a0"/>
+      <stop offset="1" stop-color="#bd796b"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="300" rx="12" fill="#151e2d"/><g clip-path="url(#frame)" transform="translate(0 76)">
+    <rect width="960" height="224" fill="url(#sky)"/>
+    <!-- Cel-shaded sky and distant clouds. -->
+    <path d="M0 105L91 99 137 103 202 96 287 103 318 100 345 106H0Z M475 75L547 69 590 73 629 67 704 75Z M0 127L130 120 206 124 294 119 352 126 428 128Z" fill="#a28b94" opacity=".24"/>
+    <circle cx="730" cy="91" r="54" fill="url(#sun)"/>
+    <path d="M661 103H801M678 111H790M689 120H771" stroke="#645361" stroke-width="2" opacity=".42"/>
+    <!-- Distant city, using flat silhouettes and restrained window light. -->
+    <path d="M0 166L0 152H34V137H62V149H88V130H112V143H136V155H175V140H206V153H227V126H247V139H277V156H322V144H354V154H387V132H413V145H447V155H479V135H503V147H521V126H545V147H581V137H613V155H640V142H670V155H705V137H726V152H761V128H786V145H812V155H842V139H872V151H900V130H921V144H960V224H0Z" fill="#343746"/>
+    <path d="M96 137h4m134-3h5m155 7h6m124-7h5m118 14h6m123-12h6m135 1h5" stroke="#e3b38d" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+    <!-- Near rooftops and an elevated railway. -->
+    <path d="M0 181L51 162 99 181H155L155 171 198 156 241 171 241 189H296V176H341V190H395V179L437 164 482 179V194H538V178H572V188H626V172L677 156 731 172V186H794V170H839V188H890V172L926 158 960 172V224H0Z" fill="#232a38"/>
+    <path d="M0 193H960V197H0Z" fill="#78808d" opacity=".5"/>
+    <path d="M0 198H960V206H0Z M100 206h5v18h-5z M320 206h5v18h-5z M550 206h5v18h-5z M790 206h5v18h-5z" fill="#151c29"/>
+    <path d="M635 182h126l12 7v4H629v-6z" fill="#b4a7a2"/>
+    <path d="M641 185h18v5h-18z M665 185h18v5h-18z M689 185h18v5h-18z M713 185h18v5h-18z M737 185h18v5h-18z" fill="#343746"/>
+    <path d="M635 192h134" stroke="#b4766d" stroke-width="1.5"/>
+    <!-- Utility poles and wires create a cinematic foreground. -->
+    <g stroke="#101722" stroke-linecap="round" fill="none">
+      <path d="M900 18V224M885 50H918M890 65H912" stroke-width="3"/>
+      <path d="M582 99V224M573 115H591M576 128H588" stroke-width="2"/>
+      <path d="M0 48Q425 109 900 50L960 41M0 63Q427 124 900 65L960 55" stroke-width="1.3" opacity=".8"/>
+      <path d="M582 115Q742 153 900 50M582 128Q748 165 900 65" stroke-width="1.2" opacity=".8"/>
+    </g>
+    <!-- Editorial signature, independent of the profile copy below. -->
+    <path d="M29 25H70" stroke="#d8aa85" stroke-width="2"/>
+    <text x="29" y="42" font-family="monospace" font-size="10" letter-spacing="2.2" fill="#ead5c7">AFTER HOURS / 01</text>
+    <path d="M0 223H960" stroke="#d8aa85" stroke-opacity=".5"/>
+    <rect x=".5" y=".5" width="959" height="223" rx="11.5" fill="none" stroke="#a99a9c" stroke-opacity=".27"/>
+  </g>
+  <rect x="0" y="0" width="960" height="76" rx="12" fill="#151e2d"/>
+  <path d="M25 18H935" stroke="#4a4554"/>
+  <path d="M25 18H105" stroke="#d8aa85" stroke-width="2"/>
+  <circle cx="918" cy="36" r="4" fill="#d8aa85"/><circle cx="932" cy="36" r="4" fill="#4a4554"/>
+  <text x="29" y="39" font-family="monospace" font-size="13" letter-spacing="2" fill="#d8aa85">PROFILE / 01</text>
+  <text x="29" y="68" font-family="system-ui,sans-serif" font-size="28" font-weight="700" fill="#ead5c7">BLUNT SWORDMAN</text>
+  <text x="930" y="65" text-anchor="end" font-family="monospace" font-size="12" fill="#c5b4b3">JAKARTA · ID</text>
+  <rect x="28" y="145" width="455" height="89" rx="5" fill="#151e2d" fill-opacity=".93" stroke="#776b76"/>
+  <text x="45" y="171" font-family="monospace" font-size="11" letter-spacing="2" fill="#d8aa85">ENGINEERING / AFTER HOURS</text>
+  <text x="45" y="202" font-family="system-ui,sans-serif" font-size="23" font-weight="600" fill="#ead5c7">Build. Learn. Repeat.</text>
+  <text x="45" y="220" font-family="monospace" font-size="12" fill="#c5b4b3">BACKEND · DISTRIBUTED SYSTEMS</text>
+</svg>
