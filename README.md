@@ -1,7 +1,7 @@
 <div align="center">
-  <a href="https://mein-gehirn.tech"><img src="assets/hero-station.svg" width="100%" alt="Blunt Swordman, software engineer in Jakarta. A night train platform with a station sign naming the neighbouring stops: backend and distributed systems." /></a>
+  <a href="https://mein-gehirn.fun"><img src="assets/hero-station.svg" width="100%" alt="Blunt Swordman, software engineer in Jakarta. A night train platform with a station sign naming the neighbouring stops: backend and distributed systems." /></a>
 
-  <a href="https://mein-gehirn.tech"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-202A3B?style=flat-square&amp;logo=firefoxbrowser&amp;logoColor=EAD5C7&amp;labelColor=202A3B" /></a>
+  <a href="https://mein-gehirn.fun"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-202A3B?style=flat-square&amp;logo=firefoxbrowser&amp;logoColor=EAD5C7&amp;labelColor=202A3B" /></a>
   <a href="https://www.linkedin.com/in/bedy-briliant-wijaya/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-202A3B?style=flat-square&amp;logo=linkedin&amp;logoColor=EAD5C7&amp;labelColor=202A3B" /></a>
   <a href="https://gitlab.com/bluntswordman"><img alt="GitLab" src="https://img.shields.io/badge/GitLab-202A3B?style=flat-square&amp;logo=gitlab&amp;logoColor=EAD5C7&amp;labelColor=202A3B" /></a>
   <a href="https://www.instagram.com/_brln.by/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-202A3B?style=flat-square&amp;logo=instagram&amp;logoColor=EAD5C7&amp;labelColor=202A3B" /></a>
@@ -25,6 +25,6 @@ I build backend services, microservices and distributed systems, which is to say
 
 ## After hours
 
-After work I watch anime the way other people read Kierkegaard: for the despair, and for the rare good ending. Fiction, I suspect, is documentation for feelings that never shipped an API. Write to me through the [contact form](https://mein-gehirn.tech#contact). I will answer eventually, like any eventually consistent system.
+After work I watch anime the way other people read Kierkegaard: for the despair, and for the rare good ending. Fiction, I suspect, is documentation for feelings that never shipped an API. Write to me through the [contact form](https://mein-gehirn.fun#contact). I will answer eventually, like any eventually consistent system.
 
 <p align="right"><sub>静かな夜 (quiet night)</sub></p>
