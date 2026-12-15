@@ -14,6 +14,10 @@ One metaphor across the profile: an engineer catching the last train home. The h
 
 No colors outside this table.
 
+## Voice
+
+A literary, slightly off-kilter philosopher who happens to run distributed systems. Every line still states a plain fact first (what I build, what is counted, how to reach me); the aside comes after it. No jokes that hide the meaning, and the GitRoasted quote stays verbatim.
+
 ## Rules
 
 - No ALL-CAPS labels and no section numbering. Numbering appears only where the content is a real sequence.
@@ -24,7 +28,7 @@ No colors outside this table.
   - Roast announcement: the chime plays, the speaker pulses, and the GitRoasted text types out line by line, then the card holds and restarts every 40 s. The text is a static quote from GitRoasted (14 December 2026); GitRoasted has no embed or API, so refresh it by hand.
   - Timetable (generated): cars arrive into each year row, language lines draw in, and the current year's LED blinks while a light runs along its row.
 - Badges: Shields `flat-square`, Panel background, social logos in Paper. Language and editor icons on the pass come from Simple Icons (CC0) in Amber; Java uses a drawn coffee cup because Simple Icons has no Java mark.
-- The portrait on the commuter pass is `makise_kurisu.jpg` remapped to the palette and embedded as base64, because SVGs loaded as images cannot fetch other files. The other originals stay in `assets/`.
+- The portrait on the commuter pass is my own anime-style portrait, cropped and remapped to the palette, and embedded as base64 because SVGs loaded as images cannot fetch other files. The source image is not in the repository.
 - SVG text uses the viewer's system fonts. The katakana on the sign needs a Japanese font, which Windows, macOS, iOS and Android ship by default.
 
 ## Maintenance

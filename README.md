@@ -9,15 +9,15 @@
 
 ## Beneath the surface
 
-I build reliable backend services, microservices and distributed systems, and I like knowing how things work one layer further down than I need to.
+I build backend services, microservices and distributed systems, which is to say I spend my days persuading machines in different places to agree on what time it is. I always dig one layer deeper than the task requires, because that is where the interesting lies are kept.
 
-<img src="assets/commuter-pass.svg" width="100%" alt="Commuter pass with an anime-style portrait. Route: backend to distributed systems, via microservices. Writes TypeScript, Go and Java. Edits in Zed." />
+<img src="assets/commuter-pass.svg" width="100%" alt="Commuter pass with an anime-style portrait of me reading in a library. Route: backend to distributed systems, via microservices and mild existential doubt. Thinks in TypeScript, Go and Java. Lives in Zed." />
 
 ## Timetable
 
 <a href="https://github.com/bluntswordman?tab=repositories"><img src="assets/timetable.svg" width="100%" alt="Public repositories grouped by the year they were last pushed, and the primary languages they are written in" /></a>
 
-<sub>Counts repositories, not commits or code volume. For day-by-day activity see the [contribution graph](https://github.com/bluntswordman#js-contribution-activity).</sub>
+<sub>It counts repositories, not commits. A life is not measured in lines of code either. The day-to-day confessions are kept in the [contribution graph](https://github.com/bluntswordman#js-contribution-activity).</sub>
 
 ## Announced to an empty platform
 
@@ -25,6 +25,6 @@ I build reliable backend services, microservices and distributed systems, and I 
 
 ## After hours
 
-Anime, curiosity, and the last train home. A little fiction goes a long way. Say hello through the [contact form](https://mein-gehirn.tech#contact).
+After work I watch anime the way other people read Kierkegaard: for the despair, and for the rare good ending. Fiction, I suspect, is documentation for feelings that never shipped an API. Write to me through the [contact form](https://mein-gehirn.tech#contact). I will answer eventually, like any eventually consistent system.
 
 <p align="right"><sub>静かな夜 (quiet night)</sub></p>

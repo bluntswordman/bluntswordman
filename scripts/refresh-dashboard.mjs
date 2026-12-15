@@ -14,7 +14,7 @@ function render(repos,date) {
   const counts=years.map(y=>repos.filter(r=>String(r.pushed_at||"").slice(0,4)===String(y)).length);
   const older=repos.filter(r=>r.pushed_at&&Number(r.pushed_at.slice(0,4))<years[0]).length;
   const plural=(n,one,many=one+"s")=>n+" "+(n===1?one:many);
-  const W=720, rowH=48, top0=78;
+  const W=720, rowH=48, top0=92;
   const rows=years.map((y,i)=>{const yy=top0+i*rowH, n=counts[i];
     const cars=Array.from({length:n},(_,k)=>`<rect x="${132+k*40}" y="${yy+12}" width="34" height="20" rx="3" fill="${paper}"/><path d="M${138+k*40} ${yy+18}h8v6h-8zM${150+k*40} ${yy+18}h8v6h-8z" fill="${ink}"/>`).join("");
     const now=i===4, delay=(.3+i*.22).toFixed(2);
@@ -42,11 +42,12 @@ function render(repos,date) {
 </style>
 <g font-family="system-ui,-apple-system,'Segoe UI',sans-serif">
 <rect width="${W}" height="${H}" rx="12" fill="${ink}"/>
-<text x="24" y="52" font-size="17" fill="${amber}">${plural(repos.length,"public repository","public repositories")}, ${plural(stars,"star")}. One car per repository, by year of last push.</text>
+<text x="24" y="44" font-size="17" fill="${amber}">${plural(repos.length,"public repository","public repositories")}, ${plural(stars,"star")}.</text>
+<text x="24" y="68" font-size="17" fill="${paper}" fill-opacity=".75">Each car is a repository, parked under the year I last remembered it.</text>
 ${rows}
-<text x="24" y="${ly-26}" font-size="17" font-weight="700" fill="${paper}">Lines by primary language</text>
+<text x="24" y="${ly-26}" font-size="17" font-weight="700" fill="${paper}">Lines by primary language, in order of loyalty</text>
 ${lines||`<text x="24" y="${ly+5}" font-size="17" fill="${paper}">No classified repositories</text>`}
-<text x="24" y="${H-20}" font-size="14" fill="${paper}" fill-opacity=".7">Forks excluded${older?", "+older+" pushed before "+years[0]:""}. Updated ${esc(date)} from public GitHub data.</text>
+<text x="24" y="${H-20}" font-size="14" fill="${paper}" fill-opacity=".7">Forks excluded; what is borrowed is not counted${older?". "+older+" more fell asleep before "+years[0]:""}. Updated ${esc(date)} from public GitHub data.</text>
 </g></svg>\n`;
 }
 const owner = "bluntswordman";
