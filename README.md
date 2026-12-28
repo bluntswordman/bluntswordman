@@ -2,7 +2,7 @@
   <a href="https://mein-gehirn.fun"><img src="assets/hero-station.svg" width="100%" alt="Blunt Swordman, software engineer in Jakarta. A night train platform with a station sign naming the neighbouring stops: backend and distributed systems." /></a>
 
   <a href="https://mein-gehirn.fun"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-202A3B?style=flat-square&amp;logo=firefoxbrowser&amp;logoColor=EAD5C7&amp;labelColor=202A3B" /></a>
-  <a href="https://www.linkedin.com/in/bedy-briliant-wijaya/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-202A3B?style=flat-square&amp;logo=linkedin&amp;logoColor=EAD5C7&amp;labelColor=202A3B" /></a>
+  <a href="https://www.linkedin.com/in/bedy-briliant-wijaya/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-202A3B?style=flat-square&amp;logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjI0IiByeD0iNCIgZmlsbD0iI0VBRDVDNyIvPjxjaXJjbGUgY3g9IjciIGN5PSI2LjYiIHI9IjEuOSIgZmlsbD0iIzIwMkEzQiIvPjxwYXRoIGQ9Ik01LjMgOS41aDMuNFYxOUg1LjN6TTEwLjYgOS41aDMuMnYxLjRjLjUtLjkgMS43LTEuNyAzLjQtMS43IDMgMCAzLjYgMiAzLjYgNC41VjE5aC0zLjR2LTQuNmMwLTEuMSAwLTIuNS0xLjYtMi41cy0xLjggMS4yLTEuOCAyLjRWMTloLTMuNHoiIGZpbGw9IiMyMDJBM0IiLz48L3N2Zz4%3D&amp;labelColor=202A3B" /></a>
   <a href="https://gitlab.com/bluntswordman"><img alt="GitLab" src="https://img.shields.io/badge/GitLab-202A3B?style=flat-square&amp;logo=gitlab&amp;logoColor=EAD5C7&amp;labelColor=202A3B" /></a>
   <a href="https://www.instagram.com/_brln.by/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-202A3B?style=flat-square&amp;logo=instagram&amp;logoColor=EAD5C7&amp;labelColor=202A3B" /></a>
 </div>
